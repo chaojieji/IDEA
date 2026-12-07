@@ -1,0 +1,11 @@
+# Tested with Python 3.9, torch 2.6.0 and CUDA 11.8
+torch>=2.0
+torchvision
+git+https://github.com/openai/CLIP.git
+ml_collections
+absl-py
+numpy
+Pillow
+opencv-python
+tqdm
+timm  # only for the ImageNet classifier nf_resnet50
